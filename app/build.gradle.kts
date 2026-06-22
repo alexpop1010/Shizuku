@@ -37,7 +37,7 @@ android {
     }
 
 }
-val shizuku_version = "13.1.5"
+val shizuku_version = "12.1.0"
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)
